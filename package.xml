@@ -4,7 +4,7 @@
   <name>rmw_bench_test</name>
   <version>0.0.0</version>
   <description>TODO: Package description</description>
-  <maintainer email="taiga.arai@whill.inc">arai</maintainer>
+  <maintainer email="araitaiga2020.service@gmail.com">Taiga Arai</maintainer>
   <license>TODO: License declaration</license>
 
   <buildtool_depend>ament_cmake</buildtool_depend>
