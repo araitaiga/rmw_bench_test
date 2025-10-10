@@ -2,6 +2,9 @@
 
 This package tests DDS communication stability when launching multiple nodes simultaneously.
 
+<img width="1114" height="945" alt="image" src="https://github.com/user-attachments/assets/9e734831-de09-4ec9-ac94-bf04730706de" />
+
+
 ## Usage
 
 To use the Cyclone DDS implementation, set the following environment variable:
